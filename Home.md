@@ -1,6 +1,4 @@
-## Introduction
-
-Welcome to the Syntherrupter wiki. This is a collection of how-tos and documentation around Syntherrupter. 
+elcome to the Syntherrupter Wiki. This is a collection of how-tos and documentation around Syntherrupter. 
 
 ## Content
 
